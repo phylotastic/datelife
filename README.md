@@ -17,7 +17,6 @@ badge_cran_checks("phylotastic/datelife")
 status](https://www.r-pkg.org/badges/version/datelife)](https://CRAN.R-project.org/package=datelife)
 [![CRAN RStudio mirror
 downloads](https://cranlogs.r-pkg.org/badges/datelife)](https://www.r-pkg.org/pkg/datelife)
-[![DOI](https://zenodo.org/badge/23036/phylotastic/datelife.svg)](https://zenodo.org/badge/latestdoi/23036/phylotastic/datelife)
 
 <!-- Development status -->
 
@@ -95,7 +94,7 @@ from the CRAN repository. For example, to install `version 0.6.1`, you
 can run:
 
 ``` r
-devtools::install_version("datelife", version="0.6.1")
+devtools::install_version("datelife", version="0.7.1")
 ```
 
 You can install `datelife`’s development version from its GitHub
@@ -114,14 +113,13 @@ the accompanying paper:
 O’Meara B, Sanchez-Reyes L, Eastman J, Heath T, Wright A, Schliep K,
 Chamberlain S, Midford P, Harmon L, Brown J, Pennell M, Alfaro M (2023).
 <em>datelife: Scientific Data on Time of Lineage Divergence for Your
-Taxa</em>. R package version 0.6.7,
+Taxa</em>. R package version 0.7.1,
 <a href="https://doi.org/10.5281/zenodo.593938">https://doi.org/10.5281/zenodo.593938</a>.
 </p>
 <p>
-Sanchez-Reyes L, O’Meara B (2019). “datelife: Leveraging databases and
-analytical tools to reveal the dated Tree of Life.” <em>bioRxiv</em>,
-<b>782094</b>.
-<a href="https://doi.org/10.1101/782094">https://doi.org/10.1101/782094</a>.
+Sanchez-Reyes L, McTavish E, O’Meara B (2024). “DateLife: Leveraging Databases and Analytical Tools to Reveal the Dated Tree of Life.” <em>Systematic Biology</em>,
+<b>73</b>(2): 470-485.
+<a href="https://doi.org/10.1093/sysbio/syae015">https://doi.org/10.1093/sysbio/syae015</a>.
 </p>
 
 You can get these citations and the bibtex entry with:
